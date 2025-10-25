@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ِABOOD</title>
+  <style>
+    /* ====== Reset بسيط ====== */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: #f5f6f8;
+      color:#1b1b1b;
+      line-height:1.4;
+      padding:24px;
+      direction: rtl; /* لأن الصفحة بالعربي */
+    }
+
+    /* ====== Header ====== */
+    .header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom:20px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    .logo{
+      width:56px;height:56px;border-radius:10px;
+      background:linear-gradient(135deg,#2b7cff,#00c6a7);
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:700;font-size:20px;
+      box-shadow:0 6px 18px rgba(43,124,255,0.18);
+    }
+    h1{font-size:20px}
+
+    /* ====== Controls ====== */
+    .controls{
+      display:flex;gap:8px;align-items:center;
+    }
+    .search{
+      padding:8px 12px;border-radius:8px;border:1px solid #e0e0e0;
+      background:white;min-width:180px;
+    }
+
+    /* ====== Grid ====== */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:18px;
+      margin-top:12px;
+    }
+
+    /* بطاقة المنتج */
+    .card{
+      background:white;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 6px 18px rgba(17,24,39,0.06);
+      transition:transform .18s ease, box-shadow .18s ease;
+      display:flex;
+      flex-direction:column;
+    }
+    .card:hover{ transform:translateY(-6px); box-shadow:0 18px 36px rgba(17,24,39,0.12); }
+
+    .thumb{
+      width:100%;
+      aspect-ratio: 4 / 3;
+      object-fit:cover;
+      display:block;
+      background:#ddd url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="100%" height="100%" fill="%23dddddd"/></svg>') center/cover no-repeat;
+    }
+
+    .info{
+      padding:12px;
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      flex:1;
+    }
+
+    .title{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+    }
+    .title h3{font-size:16px;margin:0}
+    .badge{
+      font-size:13px;padding:4px 8px;border-radius:999px;background:#f0f8ff;color:#1665ff;
+    }
+
+    .specs{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      font-size:13px;
+      color:#444;
+    }
+    .spec{ background:#fbfdff;border:1px solid #eef6ff;padding:6px 8px;border-radius:8px; }
+
+    .price-row{
+      margin-top:auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+    }
+    .price{ font-weight:700;color:#0b6b3a }
+    .btn{
+      padding:8px 10px;border-radius:8px;border:none;background:#0b6b3a;color:white;
+      cursor:pointer;font-size:13px;
+    }
+
+ .center {
+  display: flex;
+  justify-content: center;  /* توسيط أفقي */
+  align-items: center;       /* توسيط عمودي */
+  text-align: center;        /* توسيط النص إذا موجود */
+  width: 100%;               /* يخلي الـ div يمتد بعرض الصفحة أو العنصر الأب */
+}
+
+    /* ====== Responsive ====== */
+    @media (max-width:1100px){ .gallery{grid-template-columns: repeat(3,1fr);} }
+    @media (max-width:800px){ .gallery{grid-template-columns: repeat(2,1fr);} .header{flex-direction:column;align-items:flex-start} }
+    @media (max-width:480px){ .gallery{grid-template-columns: 1fr;} .search{min-width:0;width:100%} }
+
+    /* ====== Footer ====== */
+    footer{ margin-top:22px;text-align:center;color:#666;font-size:13px }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div></div>
+    <div></div>
+    <div class="brand">
+      <div class="logo"><img src="imgs/abd.png"></div>
+      <div>
+        <h1 style="font-size: 22px; color: #2aa9bb" >معرض عبود</h1>
+        <div style="font-size:13px;color:#666"> الوكيل الحصري لماركة  <h  style="color: #2aa9bb"  >DELI TIRE</h> الاندنوسية</div>
+        <br> <hr>
+      </div>
+    </div>
+<div class="center">
+     <img src="imgs/deliIMG2.png"> 
+   
+</div>
+<div> 
+  يوفر <h  style="color: #2aa9bb">معرض عبود</h>   جميع قياسات واحجام اطارات الدراجات النارية لكافة الاستخدامات لطرق الوعرة والمعبدة <b style="color: darkred; ;" >وبظمان 3 أشهر</b>
+
+</div>
+<div > 
+  <b>يمكن التواصل عبر الارقام التالية او زورو موقعنا على الفيس بوك</b><br>
+  
+  <p>عبد الكريم : 07722272237</p>
+  <p>عبد الرحيم : 07713853817</p>
+  <p>المحل :     07755331180  </p>
+  <a href="https://www.facebook.com/profile.php?id=61573536456429" target="_blank">
+    <img src="imgs/Delitir.png" >
+  </a>
+  
+</div>
+<div>
+  <br>
+<h3  style="color: #2aa9bb"  >DELI TIRE</h3> هي ماركة عالمية مسجلة ومرخصة في اندنوسيا والعالم تأسست سنة 1956<br>
+لانتاج الاطارات بمواصفات ذات جودة عالية جداً الشهادات الحاصلة عليها :<br>
+. ISO 9001<br>
+. (SNI) المعيار الوطني الاندنوسي   <br>
+. (ECE) الاوربية<br>
+. (DOT) الامريكية<br>
+. (JIS) اليابانية<br>
+
+</div>
+   
+
+  <!-- ====== معرض الإطارات ====== -->
+  <main>
+    <section class="gallery" id="gallery">
+
+      <!-- بطاقة مثال 1 -->
+      <article class="card">
+        <img class="thumb" src="imgs/SC-109R-510x600.jpg" alt="إطار خشب موديل A">
+        <div class="info">
+          <div class="title">
+            <h3>اطار حجم <br>
+              120/80/14<br>
+              120/70/14<br>
+              110/70/14<br>
+              100/90/14 <br>
+              100/80/14<br>
+              90/90/14<br>
+
+
+            </h3>
+            <div class="badge">متوفر</div>
+          </div>
+
+          
+
+          <div class="price-row">
+            
+            <button class="btn" onclick="window.location.href='page_14T.html'"> مواصفات الاطار</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- بطاقة مثال 2 -->
+      <article class="card">
+        <img class="thumb" src="images/frame2.jpg" alt="إطار معدن موديل B">
+        <div class="info">
+          <div class="title">
+            <h3>إطار معدن - موديل B</h3>
+            <div class="badge" style="background:#fff6ea;color:#b87100;border:1px solid #fde7c7">مميز</div>
+          </div>
+
+          <div class="specs">
+            <div class="spec">المقاس: 20×25 سم</div>
+            <div class="spec">المادة: معدن مطلي</div>
+            <div class="spec">الوزن: 280 غ</div>
+          </div>
+
+          <div class="price-row">
+            <div class="price">سعر: 8,500 د.ع</div>
+            <button class="btn" onclick="alert('تم إضافة الموديل B إلى السلة')">أضف للسلة</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- بطاقة مثال 3 -->
+      <article class="card">
+        <img class="thumb" src="images/frame3.jpg" alt="إطار موديل C">
+        <div class="info">
+          <div class="title">
+            <h3>إطار موديل C</h3>
+            <div class="badge">عرض</div>
+          </div>
+
+          <div class="specs">
+            <div class="spec">المقاس: 40×60 سم</div>
+            <div class="spec">المادة: خشب + زجاج</div>
+            <div class="spec">اللون: بني فاتح</div>
+          </div>
+
+          <div class="price-row">
+            <div class="price">سعر: 20,000 د.ع</div>
+            <button class="btn" onclick="alert('تم إضافة الموديل C إلى السلة')">أضف للسلة</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- بطاقة مثال 4 -->
+      <article class="card">
+        <img class="thumb" src="images/frame4.jpg" alt="إطار موديل D">
+        <div class="info">
+          <div class="title">
+            <h3>إطار موديل D</h3>
+            <div class="badge" style="background:#fff0f6;color:#b5244b;border:1px solid #ffd6e6">خصم</div>
+          </div>
+
+          <div class="specs">
+            <div class="spec">المقاس: 15×20 سم</div>
+            <div class="spec">المادة: بوليستر</div>
+            <div class="spec">اللون: أبيض</div>
+          </div>
+
+          <div class="price-row">
+            <div class="price">سعر: 5,000 د.ع</div>
+            <button class="btn" onclick="alert('تم إضافة الموديل D إلى السلة')">أضف للسلة</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ممكن تضيف المزيد من البطاقات بنفس الشكل -->
+    </section>
+  </main>
+
+  <footer>
+    © 2025 محل عبود — للتواصل: 0770-XXXXXXX
+  </footer>
+
+</body>
+</html>
